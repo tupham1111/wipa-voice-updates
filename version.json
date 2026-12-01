@@ -1,0 +1,42 @@
+{
+  "version": "4.5.0",
+  "build_date": "2026-12-01",
+  "edition": "WIPA Voice Pro",
+  "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
+  "changelog": [
+    {
+      "version": "4.5.0",
+      "date": "2026-12-01",
+      "highlights_vi": [
+        "Kiến trúc Chống Cào Mã Nguồn 2 Tầng: kho gốc Private tuyệt đối + kênh phân phối gói nhị phân mã hóa (package.wipa) và ẩn hoàn toàn nguồn cập nhật trên giao diện",
+        "Bảng Quản trị Học viên Vĩnh viễn dành riêng cho Founder: dán hàng loạt Gmail từ Google Forms / Sheets để cấp quyền Trọn đời và đồng bộ băm ẩn danh HMAC-SHA256 lên Cloud 1 chạm",
+        "Hỗ trợ song song Đăng nhập Google (tự đối chiếu danh sách Học viên Vĩnh viễn) và Mã kích hoạt Trọn đời cá nhân (WIPA-LIFE-...)"
+      ],
+      "highlights_en": [
+        "2-Tier Anti-Scraping Architecture: strictly Private core repo + encrypted binary update channel (package.wipa) with hidden source settings",
+        "Founder Lifetime Student Manager: bulk-paste learner Gmails from Google Forms / Sheets to grant Lifetime access via privacy-preserving HMAC-SHA256 Cloud registry",
+        "Dual unlock support via Google Sign-In (verified against WIPA member registry) and personal Lifetime License Keys (WIPA-LIFE-...)"
+      ]
+    },
+    {
+      "version": "4.4.0",
+      "date": "2026-12-01",
+      "highlights_vi": [
+        "Tích hợp Đăng nhập Google (OAuth 2.0 + PKCE) kèm Chế độ Khóa Học viên và luồng Cập nhật trực tuyến 3 bước"
+      ],
+      "highlights_en": [
+        "Google Sign-In (OAuth 2.0 + PKCE) with Student Login Gate and 3-step Online Update preview modal"
+      ]
+    },
+    {
+      "version": "4.3.1",
+      "date": "2026-12-01",
+      "highlights_vi": [
+        "Diệt tận gốc câu ảo YouTube nội dòng, thu âm đọc dài 2 - 15+ phút và bóc băng Video đa ngôn ngữ 3 chiều (.SRT / .TXT)"
+      ],
+      "highlights_en": [
+        "Inline YouTube hallucination scrubber, 2 - 15+ min long-form dictation, and 3-way multi-language .SRT/.TXT"
+      ]
+    }
+  ]
+}
