@@ -1,9 +1,23 @@
 {
-  "version": "4.6.0",
-  "build_date": "2026-12-01",
+  "version": "4.6.1",
+  "build_date": "2026-12-02",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
+    {
+      "version": "4.6.1",
+      "date": "2026-12-02",
+      "highlights_vi": [
+        "Khắc phục triệt để lỗi sập ngầm xung đột luồng âm thanh C (PortAudio BEX64) khiến cửa sổ không mở lại được",
+        "Nâng cấp cửa sổ WIPA Voice tự phục hồi (Self-Healing Watchdog): tự động khởi động lại lõi nền và tải lại giao diện nếu dịch vụ nền từng bị ngắt",
+        "Đồng bộ âm báo hệ thống Windows (winsound) độc lập hoàn toàn với luồng thu âm Microphone & Tai nghe 3.5mm"
+      ],
+      "highlights_en": [
+        "Eliminated native PortAudio BEX64 C-callback thread collision that prevented reopening the app",
+        "Self-Healing Studio Window Watchdog: auto-boots background engine and reloads UI if disconnected",
+        "Isolated Windows native sound cues (winsound) from active Microphone & 3.5mm Headset input streams"
+      ]
+    },
     {
       "version": "4.6.0",
       "date": "2026-12-01",
@@ -26,16 +40,6 @@
       ],
       "highlights_en": [
         "2-Tier Anti-Scraping Architecture (Private repo + encrypted package.wipa) and Founder Lifetime Student Manager"
-      ]
-    },
-    {
-      "version": "4.4.0",
-      "date": "2026-12-01",
-      "highlights_vi": [
-        "Tích hợp Đăng nhập Google (OAuth 2.0 + PKCE), Bóc băng đa ngôn ngữ 3 chiều (.SRT / .TXT) và Họp Zoom WASAPI Loopback"
-      ],
-      "highlights_en": [
-        "Google Sign-In (OAuth 2.0 + PKCE), 3-way multi-language .SRT/.TXT transcription, and WASAPI Loopback Zoom capture"
       ]
     }
   ]
