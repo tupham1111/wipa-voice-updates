@@ -1,9 +1,21 @@
 {
-  "version": "4.6.2",
+  "version": "4.6.3",
   "build_date": "2026-12-02",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
+    {
+      "version": "4.6.3",
+      "date": "2026-12-02",
+      "highlights_vi": [
+        "Sửa lỗi không chạy được trên MacBook: lõi nền chạy không giao diện nổi, cửa sổ chính mở bằng pywebview, bỏ phụ thuộc API Windows",
+        "Cài đặt MacBook 1 dòng lệnh trong Terminal (không bị macOS chặn file lạ), tự tải Python riêng nếu máy chưa có, tự mở trang cấp quyền Micro và Trợ năng"
+      ],
+      "highlights_en": [
+        "Fixed macOS startup crash: headless engine, pywebview main window, no Windows-only API dependency",
+        "One-line Terminal installer for MacBook (bypasses Gatekeeper), auto-downloads standalone Python if missing, opens Microphone and Accessibility permission panes"
+      ]
+    },
     {
       "version": "4.6.2",
       "date": "2026-12-02",
