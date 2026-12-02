@@ -1,9 +1,21 @@
 {
-  "version": "4.6.5",
+  "version": "4.6.6",
   "build_date": "2026-12-02",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
+    {
+      "version": "4.6.6",
+      "date": "2026-12-02",
+      "highlights_vi": [
+        "Thêm Bảng Hướng Dẫn Bắt Đầu Nhanh 3 Bước + Ô Thử Giọng Trực Tiếp (kèm sóng âm Micro) ngay trên trang Tổng quan để người mới biết bấm mục nào ngay lập tức",
+        "Khắc phục triệt để chế độ nói Offline không cần API trên máy mới: sửa lỗi thiếu last_foreground_hwnd trên MacBook, tải sẵn gói Offline Nhanh (~145 MB) không dùng symlink tránh lỗi quyền Windows và hiển thị tiến trình trực tiếp"
+      ],
+      "highlights_en": [
+        "Added interactive 3-Step Quick Start Guide + Live Microphone & Dictation Test Box right on the Overview screen",
+        "Fixed zero-API Offline dictation on fresh machines: resolved MacBook NullHUD attribute bug, symlink-free local model download (~145 MB fast pack), and live status feedback"
+      ]
+    },
     {
       "version": "4.6.5",
       "date": "2026-12-02",
