@@ -1,9 +1,19 @@
 {
-  "version": "4.6.3",
+  "version": "4.6.4",
   "build_date": "2026-12-02",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
+    {
+      "version": "4.6.4",
+      "date": "2026-12-02",
+      "highlights_vi": [
+        "Bảo mật: ẩn hoàn toàn mục cấu hình OAuth và địa chỉ máy chủ khỏi tài khoản Học viên, chỉ Founder mới thấy và chỉnh được"
+      ],
+      "highlights_en": [
+        "Security: OAuth admin settings and server address are now hidden from Student accounts (Founder only)"
+      ]
+    },
     {
       "version": "4.6.3",
       "date": "2026-12-02",
