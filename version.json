@@ -1,9 +1,21 @@
 {
-  "version": "4.6.4",
+  "version": "4.6.5",
   "build_date": "2026-12-02",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
+    {
+      "version": "4.6.5",
+      "date": "2026-12-02",
+      "highlights_vi": [
+        "Phân quyền chuẩn: chỉ đăng nhập Google bằng Gmail Quản trị viên mới thấy các mục quản trị; học viên chỉ thấy quyền sử dụng của mình (Vĩnh viễn hoặc có thời hạn)",
+        "Vá lỗ hổng bảo mật: bỏ mã Founder mặc định và kiểm tra mã học viên chặt chẽ theo từng Gmail"
+      ],
+      "highlights_en": [
+        "Proper roles: only signing in with the Administrator Gmail reveals admin tools; students see only their own access level (Lifetime or timed)",
+        "Security fix: removed default Founder key and made student keys strictly bound to each Gmail"
+      ]
+    },
     {
       "version": "4.6.4",
       "date": "2026-12-02",
