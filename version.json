@@ -1,9 +1,21 @@
 {
-  "version": "4.7.0",
+  "version": "4.7.1",
   "build_date": "2026-12-02",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
+    {
+      "version": "4.7.1",
+      "date": "2026-12-02",
+      "highlights_vi": [
+        "Tối ưu trải nghiệm gõ giọng nói trên MacBook: tự động dán chuẩn dấu tiếng Việt ngay tại vị trí con trỏ đang đặt và dùng phím tắt Option + Space không xung đột bộ gõ",
+        "Áp dụng chính sách 30 ngày dùng thử miễn phí cho tài khoản mới, tự động nâng cấp lên Học viên Vĩnh viễn ngay khi được Quản trị viên kích hoạt"
+      ],
+      "highlights_en": [
+        "Optimized MacBook dictation workflow: reliable Vietnamese auto-paste right into the active cursor and conflict-free Option + Space shortcut",
+        "Enabled 30-day Free Trial for new sign-ups with automatic upgrade to Lifetime access upon Administrator activation"
+      ]
+    },
     {
       "version": "4.7.0",
       "date": "2026-12-02",
