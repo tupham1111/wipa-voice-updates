@@ -1,45 +1,43 @@
 {
-  "version": "4.6.1",
+  "version": "4.6.2",
   "build_date": "2026-12-02",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
     {
+      "version": "4.6.2",
+      "date": "2026-12-02",
+      "highlights_vi": [
+        "Bổ sung chế độ Ẩn hẳn nút thu âm nổi khỏi màn hình chính (kèm menu chuột phải ẩn nhanh và tắt tự động hiện nút nổi khi mở ứng dụng)",
+        "Bộ cài All-in-One cho máy mới: tự động tải & cài đặt ngầm Visual C++ x64, Edge WebView2, Python 3.11.9 chuẩn (vượt bẫy Microsoft Store) và toàn bộ thư viện âm thanh AI",
+        "Trình Tự Chẩn Đoán & Sửa Lỗi (2-Tu-dong-Sua-loi-WIPA-Voice.bat + nút Tự kiểm tra & Sửa lỗi trong Cài đặt chung): tự xử lý treo tiến trình, đụng cổng mạng, thiếu gói thư viện và quyền Micro Windows"
+      ],
+      "highlights_en": [
+        "Added Hidden mode for the floating HUD pill (plus quick right-click hide action and hidden-by-default on app launch)",
+        "All-in-One clean-machine installer: auto-installs Visual C++ x64, Edge WebView2, official Python 3.11.9 (bypassing Windows Store stub), and prebuilt AI audio wheels",
+        "Doctor Self-Heal engine (2-Tu-dong-Sua-loi-WIPA-Voice.bat + in-app Auto-Diagnose & Repair): auto-fixes hung processes, port conflicts, missing packages, and Windows Microphone privacy blocks"
+      ]
+    },
+    {
       "version": "4.6.1",
       "date": "2026-12-02",
       "highlights_vi": [
         "Khắc phục triệt để lỗi sập ngầm xung đột luồng âm thanh C (PortAudio BEX64) khiến cửa sổ không mở lại được",
-        "Nâng cấp cửa sổ WIPA Voice tự phục hồi (Self-Healing Watchdog): tự động khởi động lại lõi nền và tải lại giao diện nếu dịch vụ nền từng bị ngắt",
-        "Đồng bộ âm báo hệ thống Windows (winsound) độc lập hoàn toàn với luồng thu âm Microphone & Tai nghe 3.5mm"
+        "Nâng cấp cửa sổ WIPA Voice tự phục hồi (Self-Healing Watchdog): tự động khởi động lại lõi nền và tải lại giao diện nếu dịch vụ nền từng bị ngắt"
       ],
       "highlights_en": [
         "Eliminated native PortAudio BEX64 C-callback thread collision that prevented reopening the app",
-        "Self-Healing Studio Window Watchdog: auto-boots background engine and reloads UI if disconnected",
-        "Isolated Windows native sound cues (winsound) from active Microphone & 3.5mm Headset input streams"
+        "Self-Healing Studio Window Watchdog: auto-boots background engine and reloads UI if disconnected"
       ]
     },
     {
       "version": "4.6.0",
       "date": "2026-12-01",
       "highlights_vi": [
-        "Khắc phục triệt để thu âm qua Tai nghe rắc 3.5mm / USB / Bluetooth: tự bắt nóng thiết bị mới cắm không cần khởi động lại, chống triệt tiêu ngược pha stereo Realtek và khuếch đại mic tai nghe nhỏ trước bước lọc Silero VAD",
-        "Tinh gọn thanh tiêu đề trang chính (ẩn nhãn số phiên bản ở góc trên, chỉ hiển thị tập trung ở cuối trang Cài đặt chung)",
-        "Đóng gói bộ cài chuẩn học viên WIPA-Voice-Setup.zip kèm cổng hướng dẫn sử dụng trực quan trên Vercel"
+        "Khắc phục triệt để thu âm qua Tai nghe rắc 3.5mm / USB / Bluetooth: chống triệt tiêu ngược pha stereo Realtek và khuếch đại mic tai nghe nhỏ trước bước lọc Silero VAD"
       ],
       "highlights_en": [
-        "Full 3.5mm / USB / Bluetooth headset microphone fix: live hot-plug device detection, anti-phase Realtek stereo cancellation recovery, and pre-VAD inline mic boost",
-        "Streamlined main sidebar header (version label kept exclusively at the bottom of General Settings)",
-        "Packaged student installer WIPA-Voice-Setup.zip and official Vercel product & guide portal"
-      ]
-    },
-    {
-      "version": "4.5.0",
-      "date": "2026-12-01",
-      "highlights_vi": [
-        "Kiến trúc Chống Cào Mã Nguồn 2 Tầng (kho gốc Private + gói cập nhật mã hóa package.wipa) và Bảng Quản trị Học viên Vĩnh viễn cho Founder"
-      ],
-      "highlights_en": [
-        "2-Tier Anti-Scraping Architecture (Private repo + encrypted package.wipa) and Founder Lifetime Student Manager"
+        "Full 3.5mm / USB / Bluetooth headset microphone fix: anti-phase Realtek stereo cancellation recovery and pre-VAD inline mic boost"
       ]
     }
   ]
