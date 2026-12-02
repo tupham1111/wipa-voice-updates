@@ -1,89 +1,47 @@
 {
-  "version": "4.6.6",
+  "version": "4.7.0",
   "build_date": "2026-12-02",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
     {
-      "version": "4.6.6",
+      "version": "4.7.0",
       "date": "2026-12-02",
       "highlights_vi": [
-        "Thêm Bảng Hướng Dẫn Bắt Đầu Nhanh 3 Bước + Ô Thử Giọng Trực Tiếp (kèm sóng âm Micro) ngay trên trang Tổng quan để người mới biết bấm mục nào ngay lập tức",
-        "Khắc phục triệt để chế độ nói Offline không cần API trên máy mới: sửa lỗi thiếu last_foreground_hwnd trên MacBook, tải sẵn gói Offline Nhanh (~145 MB) không dùng symlink tránh lỗi quyền Windows và hiển thị tiến trình trực tiếp"
+        "Bổ sung chế độ Nói 1-1 (giữ sát từng chữ người nói để ứng dụng ngay) song song với Phiên bản Đề xuất (đã trau chuốt câu chữ mượt mà)",
+        "Nâng cấp Phòng họp thông minh: hiển thị sóng âm trực tiếp, hỗ trợ chọn ngôn ngữ cuộc họp và tự động lập biên bản chuẩn hóa rõ ràng cả khi dùng Offline",
+        "Tự động tạo biểu tượng ứng dụng WIPA Voice ngoài màn hình chính và trong mục Ứng dụng trên cả MacBook lẫn Windows",
+        "Tinh gọn nhật ký phiên bản theo định hướng tính năng phục vụ người dùng"
       ],
       "highlights_en": [
-        "Added interactive 3-Step Quick Start Guide + Live Microphone & Dictation Test Box right on the Overview screen",
-        "Fixed zero-API Offline dictation on fresh machines: resolved MacBook NullHUD attribute bug, symlink-free local model download (~145 MB fast pack), and live status feedback"
-      ]
-    },
-    {
-      "version": "4.6.5",
-      "date": "2026-12-02",
-      "highlights_vi": [
-        "Phân quyền chuẩn: chỉ đăng nhập Google bằng Gmail Quản trị viên mới thấy các mục quản trị; học viên chỉ thấy quyền sử dụng của mình (Vĩnh viễn hoặc có thời hạn)",
-        "Vá lỗ hổng bảo mật: bỏ mã Founder mặc định và kiểm tra mã học viên chặt chẽ theo từng Gmail"
-      ],
-      "highlights_en": [
-        "Proper roles: only signing in with the Administrator Gmail reveals admin tools; students see only their own access level (Lifetime or timed)",
-        "Security fix: removed default Founder key and made student keys strictly bound to each Gmail"
-      ]
-    },
-    {
-      "version": "4.6.4",
-      "date": "2026-12-02",
-      "highlights_vi": [
-        "Bảo mật: ẩn hoàn toàn mục cấu hình OAuth và địa chỉ máy chủ khỏi tài khoản Học viên, chỉ Founder mới thấy và chỉnh được"
-      ],
-      "highlights_en": [
-        "Security: OAuth admin settings and server address are now hidden from Student accounts (Founder only)"
-      ]
-    },
-    {
-      "version": "4.6.3",
-      "date": "2026-12-02",
-      "highlights_vi": [
-        "Sửa lỗi không chạy được trên MacBook: lõi nền chạy không giao diện nổi, cửa sổ chính mở bằng pywebview, bỏ phụ thuộc API Windows",
-        "Cài đặt MacBook 1 dòng lệnh trong Terminal (không bị macOS chặn file lạ), tự tải Python riêng nếu máy chưa có, tự mở trang cấp quyền Micro và Trợ năng"
-      ],
-      "highlights_en": [
-        "Fixed macOS startup crash: headless engine, pywebview main window, no Windows-only API dependency",
-        "One-line Terminal installer for MacBook (bypasses Gatekeeper), auto-downloads standalone Python if missing, opens Microphone and Accessibility permission panes"
-      ]
-    },
-    {
-      "version": "4.6.2",
-      "date": "2026-12-02",
-      "highlights_vi": [
-        "Bổ sung chế độ Ẩn hẳn nút thu âm nổi khỏi màn hình chính (kèm menu chuột phải ẩn nhanh và tắt tự động hiện nút nổi khi mở ứng dụng)",
-        "Bộ cài All-in-One cho máy mới: tự động tải & cài đặt ngầm Visual C++ x64, Edge WebView2, Python 3.11.9 chuẩn (vượt bẫy Microsoft Store) và toàn bộ thư viện âm thanh AI",
-        "Trình Tự Chẩn Đoán & Sửa Lỗi (2-Tu-dong-Sua-loi-WIPA-Voice.bat + nút Tự kiểm tra & Sửa lỗi trong Cài đặt chung): tự xử lý treo tiến trình, đụng cổng mạng, thiếu gói thư viện và quyền Micro Windows"
-      ],
-      "highlights_en": [
-        "Added Hidden mode for the floating HUD pill (plus quick right-click hide action and hidden-by-default on app launch)",
-        "All-in-One clean-machine installer: auto-installs Visual C++ x64, Edge WebView2, official Python 3.11.9 (bypassing Windows Store stub), and prebuilt AI audio wheels",
-        "Doctor Self-Heal engine (2-Tu-dong-Sua-loi-WIPA-Voice.bat + in-app Auto-Diagnose & Repair): auto-fixes hung processes, port conflicts, missing packages, and Windows Microphone privacy blocks"
-      ]
-    },
-    {
-      "version": "4.6.1",
-      "date": "2026-12-02",
-      "highlights_vi": [
-        "Khắc phục triệt để lỗi sập ngầm xung đột luồng âm thanh C (PortAudio BEX64) khiến cửa sổ không mở lại được",
-        "Nâng cấp cửa sổ WIPA Voice tự phục hồi (Self-Healing Watchdog): tự động khởi động lại lõi nền và tải lại giao diện nếu dịch vụ nền từng bị ngắt"
-      ],
-      "highlights_en": [
-        "Eliminated native PortAudio BEX64 C-callback thread collision that prevented reopening the app",
-        "Self-Healing Studio Window Watchdog: auto-boots background engine and reloads UI if disconnected"
+        "Added 1-1 Verbatim mode (exact spoken words) alongside an automatic Suggested Polished version for instant comparison",
+        "Upgraded Meeting Room: live audio level meter, language selector, and structured meeting minutes both online and offline",
+        "Automatically installs native WIPA Voice app icon onto Desktop and Applications on both MacBook and Windows",
+        "Streamlined release notes to focus purely on user-facing product capabilities"
       ]
     },
     {
       "version": "4.6.0",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "highlights_vi": [
-        "Khắc phục triệt để thu âm qua Tai nghe rắc 3.5mm / USB / Bluetooth: chống triệt tiêu ngược pha stereo Realtek và khuếch đại mic tai nghe nhỏ trước bước lọc Silero VAD"
+        "Thêm Bảng Hướng Dẫn Bắt Đầu Nhanh 3 Bước và Ô Thử Giọng Trực Tiếp ngay trên trang Tổng quan",
+        "Tích hợp gói nhận diện giọng nói Offline tốc độ nhanh dùng ngay trên máy mới không cần kết nối API",
+        "Tối ưu thu âm qua tai nghe có dây và Bluetooth, bổ sung tùy chọn ẩn gọn nút nổi khỏi màn hình chính"
       ],
       "highlights_en": [
-        "Full 3.5mm / USB / Bluetooth headset microphone fix: anti-phase Realtek stereo cancellation recovery and pre-VAD inline mic boost"
+        "Added 3-Step Quick Start Guide and Live Voice Test Box right on the Overview screen",
+        "Integrated fast Offline Voice Pack for immediate zero-API dictation on new machines",
+        "Enhanced wired & wireless headset microphone capture and added Hidden option for floating indicator"
+      ]
+    },
+    {
+      "version": "4.5.0",
+      "date": "2026-12-01",
+      "highlights_vi": [
+        "Hỗ trợ đăng nhập tài khoản Học viên WIPA, bóc băng Video/Audio đa ngôn ngữ xuất phụ đề .SRT và gõ tắt giọng nói nhiều dòng"
+      ],
+      "highlights_en": [
+        "Added WIPA Student Sign-In, multi-language Video/Audio .SRT subtitle export, and multi-line Voice Macros"
       ]
     }
   ]
