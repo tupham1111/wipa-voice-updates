@@ -1,9 +1,19 @@
 {
-  "version": "4.7.1",
-  "build_date": "2026-12-02",
+  "version": "4.7.2",
+  "build_date": "2026-12-03",
   "edition": "WIPA Voice Pro",
   "copyright": "AI Chuyên Gia - Phạm Văn Tú (WIPA)",
   "changelog": [
+    {
+      "version": "4.7.2",
+      "date": "2026-12-03",
+      "highlights_vi": [
+        "Sửa lỗi biểu tượng WIPA Voice không mở được khi giải nén vào thư mục có dấu tiếng Việt: bộ cài tự chuyển ứng dụng sang C:\\WIPA-Voice"
+      ],
+      "highlights_en": [
+        "System upgrade v4.7.2"
+      ]
+    },
     {
       "version": "4.7.1",
       "date": "2026-12-02",
